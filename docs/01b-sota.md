@@ -14,24 +14,27 @@
 
 ## 1. Problema y preguntas de búsqueda (CE 1c)
 
-*El problema en **una frase**. Después, **3-5 preguntas** que vas a contestar con este documento (por ejemplo: «¿Qué soluciones existen?», «¿Cómo ganan dinero?», «¿Qué tecnologías usan?»). Indica **dónde y cuándo** buscaste (buscadores, tiendas de aplicaciones, repositorios, informes del sector).*
-
 **Problema:** El cliente solo puede hacer reservas llamando o yendo personalmente al local.
 
 | # | Pregunta | Dónde busqué | Fecha |
 |---|---|---|---|
-| P1 | ¿Qué soluciones existen para reservar mesa en un restaurante? | Google (buscador web) | 2026-11-26 |
+| P1 | ¿Qué soluciones existen para reservar mesa en un restaurante? | Buscador, Google Play | 2026-11-26 |
 | P2 | ¿Cuánto cuestan? | Google (buscador web) | 2026-11-26 |
-| P3 | ¿Cómo gestionan las reservas (disponibilidad de mesas, cancelaciones, avisos)? | Google (buscador web) | 2026-11-26 |
-| P4 | ¿Qué les falta? | Google (buscador web) | 2026-11-26 |
+| P3 | ¿Cómo gestionan las reservas (disponibilidad de mesas, cancelaciones, avisos)? | Buscador, Google Play | 2026-11-26 |
+| P4 | ¿Qué les falta? | Reseñas | 2026-11-26 |
 
 ## 2. Soluciones existentes (CE 1a, 1c, 2a)
 
-*Tabla de **5-8** soluciones (productos, servicios o proyectos de código abierto) que resuelven total o parcialmente el problema. Incluye alguna **alternativa gratuita o de código abierto** y alguna **no digital** (hoja de cálculo, papel) si existe.*
-
 | Solución | Para quién | Qué hace | Modelo de precio | Enlace y fecha de acceso | Estado (`leído` / `sin leer`) |
-|---|---|---|---|---|
-| [RELLENAR] | | | | |
+|---|---|---|---|---|---|
+| TheFork (ElTenedor) | Restaurantes que quieren captar clientes nuevos | Marketplace: el cliente busca y reserva; el restaurante gestiona con TheFork Manager | Suscripción ~30 €/mes + 2-4 € por comensal | [thefork.es](https://www.thefork.es/) · 2026-12-02 | leído |
+| CoverManager | Restaurantes y grupos en España | Gestión de reservas y mesas | Unos 150 € al mes | [covermanager.com](https://www.covermanager.com/) · 2026-12-02 | leído |
+| Reserva en la web del propio restaurante | Restaurantes con web propia | Formulario de reserva con día, hora y comensales | no lo dice | [mi-huarique.com](https://mi-huarique.com) · 2026-11-26 | leído |
+| TastyIgniter (código abierto) | Restaurantes que quieren su propio sistema | Plataforma PHP/Laravel con pedidos, reserva de mesa y gestión | Gratuito, licencia MIT | [github.com/tastyigniter](https://github.com/tastyigniter/TastyIgniter) · 2026-12-02 | leído |
+| Libreta de papel y teléfono | Restaurantes pequeños | Se apunta la reserva a mano cuando el cliente llama | 0 €, pero cuesta tiempo | no aplica · 2026-12-02 | sin leer |
+| Hoja de cálculo compartida (Google Sheets) | Restaurantes con poco volumen | Lista compartida que se rellena a mano | Gratuito con cuenta de Google | [google.com/sheets/about](https://www.google.com/sheets/about/) · 2026-12-02 | leído |
+
+*Fuentes de los precios: TheFork, [ZUI Technology, 2026-09-19](https://www.zuitechnology.com/es/blog/comisiones-thefork) · `leído`. CoverManager: dato aportado por el autor del trabajo, pendiente de enlace y fecha de acceso.*
 
 *Figura: comparativa de las soluciones (opcional, un cuadrante o un esquema).*
 
