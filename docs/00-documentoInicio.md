@@ -44,8 +44,9 @@ Lo usarán los clientes y los dueños del local, bajo el contexto de empresa.
 | Tecnología | Para qué | Nivel actual (nada / algo / bien) |
 |---|---|---|
 | Docker Desktop | Base de datos | algo |
-| JavaScript | Backend | algo |
+| Java/Spring Boot | Backend | algo |
 | HTML/CSS | Frontend | bien |
+| JavaScript | Frontend | algo |
 
 ## 8. Dónde se integra con los módulos de 2.º
 

@@ -73,25 +73,29 @@ flowchart TD
 
 ## 4. Requisitos y restricciones (CE 1f)
 
-*Características que debe cumplir el proyecto, redactadas de forma **verificable** (no «debe ser rápido», sino «responde en menos de 2 s»). Parte de lo que has encontrado en [`01b-sota.md`](01b-sota.md).*
-
-> **Guía.** Numera los requisitos **funcionales** como **RF-01, RF-02…** (qué hace el sistema) y los **no funcionales** como **RNF-01…** (cómo lo hace: rendimiento, seguridad, usabilidad, disponibilidad, accesibilidad). Las **restricciones** (plazo, presupuesto, tecnología obligatoria, normativa) como **REST-01…**. Cada requisito debe tener **una medida o una prueba**. Si aún no sabes cómo lo probarás, escribe «pendiente» y complétalo antes de H3.
-
 | ID | Requisito | Tipo (funcional / no funcional / restricción) | Cómo se verifica |
 |---|---|---|---|
-| RF-01 | [RELLENAR] | funcional | |
-| RNF-01 | [RELLENAR] | no funcional | |
-| REST-01 | [RELLENAR] | restricción | |
+| RF-01 | El cliente puede reservar mesa poniendo un día y una hora que esté dentro del horario de apertura y tenga mesa libre | funcional | Se crea una reserva de prueba y se comprueba que aparece en la lista del dueño |
+| RF-02 | El cliente ve la carta con los precios de los platos | funcional | Se abre la carta y se comprueban los precios |
+| RF-03 | El dueño cambia el precio de un plato y el cambio se ve en la carta del cliente sin recargar la página | funcional | Se cambia un precio y se comprueba que la carta abierta muestra el precio nuevo sin recargar |
+| RF-04 | El cliente ve una página que explica los platos y la cultura peruana | funcional | 3 personas que no conocen la gastronomía ni la cultura peruana piden un plato en menos de 5 minutos |
+| RNF-01 | La carta de la web carga en menos de 2 segundos | no funcional | Se mide con el cronómetro del navegador al abrir la carta |
+| REST-01 | Todas las tecnologías usadas tienen un coste total de 0 €; solo planes gratuitos | restricción | Se revisa la lista de tecnologías y si se contrató algún plan de pago |
+| REST-02 | El proyecto se entrega antes del 2027-06-18 (H3) | restricción | Se comprueba que la entrega se hace antes del 2027-06-18 |
+| REST-03 | El backend se hace con Java/Spring Boot | restricción | Se revisa el código del repositorio |
 
 ### Matriz de trazabilidad
 
-*Une cada objetivo con sus requisitos, y estos con lo que los implementa y los comprueba. Se rellena por completo al final del proyecto; en H1 basta con **objetivo y requisito**.*
-
-> **Guía.** Ejemplo ficticio: *OBJ-01 Gestionar citas → RF-02 Crear una cita → CU-03 → `POST /citas` → prueba P-07.* Cada RF y cada RNF de la tabla anterior debe aparecer aquí.
-
 | Objetivo | Requisito | Caso de uso | Pantalla o endpoint | Prueba o indicador |
 |---|---|---|---|---|
-| OBJ-01 [RELLENAR] | RF-01 | | | pendiente |
+| **OBJ-01** Que un cliente reserve mesa desde la web, sin llamar por teléfono. *Medida:* el tutor hace una reserva desde la web y aparece en la lista del día | RF-01 | pendiente | pendiente | pendiente |
+| **OBJ-02** Que el cliente vea en la carta los precios que ha puesto el dueño. *Medida:* el dueño cambia un precio y el cambio se ve en la carta del cliente | RF-02 | pendiente | pendiente | pendiente |
+| OBJ-02 | RF-03 | pendiente | pendiente | pendiente |
+| OBJ-02 | RNF-01 | pendiente | pendiente | pendiente |
+| **OBJ-03** Que un cliente que no conoce la gastronomía ni la cultura peruana entienda qué se sirve. *Medida:* 3 personas que no la conocen piden un plato en menos de 5 minutos, las 3 | RF-04 | pendiente | pendiente | pendiente |
+| Todos los objetivos | REST-01 | pendiente | pendiente | pendiente |
+| Todos los objetivos | REST-02 | pendiente | pendiente | pendiente |
+| Todos los objetivos | REST-03 | pendiente | pendiente | pendiente |
 
 ## 5. Obligaciones fiscales, laborales y de prevención (CE 1g)
 
