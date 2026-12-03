@@ -11,3 +11,9 @@ Esta bitácora **hace de declaración de uso de IA** del módulo.
 | 2026-11-26 | `documentador` · `opencode/deepseek-v4.1-flash-free` | Redactar los apartados 3 y 4: los tres tipos de proyecto y los requisitos | Elegí la app web a medida, cambié la opción C por una app móvil y fijé 3 objetivos, 8 requisitos y Java/Spring Boot | `docs/01-analisis.md` §3-§4 · `docs/00-documentoInicio.md` §7 | Si |
 | 2026-11-26 | `documentador` · `opencode/deepseek-v4.1-flash-free` | Completar la tabla con 2 preguntas de búsqueda del apartado 1  | Acepté las dos preguntas y el texto con lugar y fecha | `docs/01b-sota.md` | Si |
 | 2026-12-02 | `documentador` · `opencode/deepseek-v4.1-flash-free` | Redactar el apartado 2 del SOTA con la tabla de soluciones | Puse el precio de CoverManager (150 €/mes) y dejé el de TheFork como estaba | `docs/01b-sota.md` | Si |
+
+## Desde 2026-12-03 (formato simplificado)
+
+| Fecha | Agente y modelo | Qué se pidió y qué decidí yo | Dónde quedó |
+|---|---|---|---|
+| 2026-12-03 | `documentador` · `opencode/deepseek-v4.1-flash-free` | Redactó las 7 obligaciones con su norma y la ficha de la ayuda de Gijón Impulsa; quité la licencia de apertura y descarté la ayuda de turismo porque el local no está en el registro | `docs/01-analisis.md` §5-§6 |

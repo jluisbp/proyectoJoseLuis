@@ -99,11 +99,40 @@ flowchart TD
 
 ## 5. Obligaciones fiscales, laborales y de prevención (CE 1g)
 
-*Las obligaciones que aplican a tu proyecto, **con su norma** y sus condiciones.*
+**A quién ayuda el proyecto:** a una comunidad de bienes con dos socios, sin personas contratadas, que regenta un restaurante de comida peruana en Asturias.
+
+| Obligación | Por qué le toca | Norma (con enlace) | Estado |
+|---|---|---|---|
+| IVA: repercutirlo en las consumiciones y presentar las declaraciones | El restaurante vende comida y bebida: es una actividad económica sujeta a IVA | [Ley 37/1992, del Impuesto sobre el Valor Añadido](https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740&p=20261125&tn=1) · 2026-12-03 | leído |
+| IRPF: cada socio declara su parte del beneficio | Es una comunidad de bienes, no una sociedad: la renta se atribuye a los socios | [Ley 35/2006, del IRPF](https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764&p=20261125&tn=0) · 2026-12-03 | leído |
+| Expedir factura o factura simplificada al cliente | Todo empresario tiene que documentar sus operaciones | [RD 1619/2012, de obligaciones de facturación](https://www.boe.es/buscar/act.php?id=BOE-A-2012-14696&p=20260331&tn=0) · 2026-12-03 | leído |
+| Alta en el IAE (Impuesto sobre Actividades Económicas) y pago de la cuota municipal | Toda actividad económica se da de alta en un epígrafe. El de restaurantes es el grupo 671, que se divide por tenedores (671.1 a 671.5), pero el local no tiene categoría de tenedores | [RD Leg. 1175/1990, tarifas del IAE](https://www.boe.es/buscar/act.php?id=BOE-A-1990-23930) · 2026-12-03 | leído |
+| Alta y cotización en el RETA | Los dos dueños trabajan sin contrato laboral; la ley incluye a los comuneros de bienes entre los autónomos | [Ley 20/2007, del Estatuto del trabajo autónomo](https://www.boe.es/buscar/act.php?id=BOE-A-2007-13409&p=20260902&tn=0) · 2026-12-03 | leído |
+| Prevención de riesgos laborales: no aplica | No hay trabajadores por cuenta ajena ni personal de otras empresas en el local; la ley se aplica a las relaciones laborales | [Ley 31/1995, de Prevención de Riesgos Laborales](https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292) · 2026-12-03 | leído |
+| Protección de datos: cumplir el RGPD europeo | La app guarda nombre y teléfono de los clientes al reservar | [Reglamento (UE) 2016/679, RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) · 2026-12-03 | leído |
+| Protección de datos: la ley española que completa al RGPD | La app guarda nombre y teléfono de los clientes al reservar | [LO 3/2018, de Protección de Datos Personales](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673&p=20251227&tn=0) · 2026-12-03 | leído |
 
 ## 6. Ayudas y subvenciones (CE 1h)
 
-*Al menos **una** ayuda real: fuente, requisitos y plazo.*
+**Ayuda:** «Incentivos Impulsa — Subvenciones al Emprendimiento, Innovación y Crecimiento Empresarial 2026», del Ayuntamiento de Gijón a través de Gijón Impulsa. **Línea III: Crecimiento Empresarial**.
+
+**Fuente:** [Bases y convocatoria (PDF oficial del Ayuntamiento de Gijón)](https://www.gijon.es/sites/default/files/2026-03/1.%20Bases%20Acel.,%20IA%20y%20Crecim.%202026%20V5%20(definitivas).pdf) · 2026-12-03 · leído
+
+| Dato | Qué dice la convocatoria |
+|---|---|
+| Quién puede pedirla | Micropymes y pequeñas empresas de hasta 49 trabajadores, autónomos y personas físicas. También **comunidades de bienes**, que la convocatoria admite expresamente. Hace falta tener el domicilio social, el fiscal y el centro de trabajo en **Gijón** |
+| Qué cubre | **Fase A:** consultoría para el diagnóstico y el plan de crecimiento. **Fase B:** consultoría de apoyo, licencias y suscripciones de software, publicidad y formación. **No cubre inversiones ni desarrollos a medida** |
+| Cuánto | **80 %** del presupuesto elegible. Máximo **18.000 €** para las dos fases (22.500 € de gasto elegible): 5.000 € la fase A y 15.000 € la fase B |
+| Plazo | Dos plazos: 20 días naturales desde la publicación en el BOPA (cerró en abril de 2026) y del **2026-09-01 al 2026-09-20**. 100.000 € en cada plazo |
+| Cómo se solicita | Sede electrónica del Ayuntamiento de Gijón, con los anexos III.A (datos del proyecto) y III.B (presupuesto). Hace falta certificado electrónico o tarjeta ciudadana |
+| Estado | **cerrada** (los dos plazos de 2026 han terminado) |
+
+**Encaje con el proyecto (opinión del autor, no de las bases):** la app a medida **no** entraría como gasto, porque las bases excluyen los «desarrollos a medida». Sí entrarían las licencias o suscripciones de software y la consultoría de la fase B.
+
+**Lo que no pude comprobar:**
+
+- El **código BDNS**: las bases dicen que la convocatoria se publica ahí, pero no he encontrado el número.
+- Si el restaurante cumple los requisitos concretos de la línea (tamaño y datos económicos que piden los anexos): no lo sé.
 
 ## 7. Guion de trabajo (CE 1i)
 
