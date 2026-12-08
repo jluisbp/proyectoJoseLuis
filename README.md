@@ -6,8 +6,6 @@ Creación de una aplicación web de reservas sobre el restaurante Miski Wasi par
 
 **Autoría:** Joseluis.
 
-Prueba
-
 ## Documentación
 
 - [Documento de inicio](docs/00-documentoInicio.md)
