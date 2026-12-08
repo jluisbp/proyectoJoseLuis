@@ -58,7 +58,15 @@
 
 ## 5. Hueco y diferenciación (CE 1e)
 
-*Qué **no cubren** las soluciones del apartado 2 y qué aporta tu proyecto. Es tu **propuesta de valor**, en 3-5 líneas, sin exagerar: si hay soluciones mejores que la tuya para algunos usuarios, dilo.*
+**TheFork** y **CoverManager** resuelven la reserva, pero se pagan todos los meses, y TheFork suma además una comisión por comensal: para un restaurante pequeño con dos socios, ese gasto pesa.
+
+**La reserva en la web de Mi Huarique** es gratis, pero lo que consta de ella es un formulario con día, hora y comensales: no consta que las reservas se guarden en una base de datos del restaurante ni que la carta se pueda editar.
+
+**Mi proyecto cubre ese hueco:** reserva, carta con los precios que pone el dueño y una página de cultura peruana, en una web propia y con coste 0 €.
+
+**Donde otras son mejores:** TheFork sirve mejor para captar clientes nuevos que no conocen el restaurante, y TastyIgniter ya trae el sistema hecho; mi web no hace ni lo uno ni lo otro.
+
+*El importe mensual de CoverManager (unos 150 €) no tiene enlace ni fecha de acceso: queda anotado en el apartado 8.*
 
 ## 6. Decisiones derivadas (CE 1e, 1f, 2b)
 

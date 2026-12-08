@@ -136,7 +136,17 @@ flowchart TD
 
 ## 7. Guion de trabajo (CE 1i)
 
-*Fases, hitos y responsables del proyecto. Puede enlazar al tablero de GitHub Projects.*
+**Fechas:** las del calendario del curso. Son provisionales hasta que el centro apruebe el calendario.
+
+| Fase | Fechas | Tareas principales | Responsable | Hito |
+|---|---|---|---|---|
+| 1. Análisis | 2026-11-06 a 2026-11-26 | Cerrar el documento de inicio y los apartados 1-6 del análisis; buscar las normas y la ayuda y anotar su estado | Autor | **H1** 2026-11-26 |
+| 2. Diseño | 2026-11-26 a 2026-12-10 | Diseñar la base de datos y los mockups de las tres pantallas (reserva, carta y cultura); definir la arquitectura Java/Spring Boot + SQL | Autor | — |
+| 3. Planificación | 2026-12-10 a 2027-01-21 | Desglosar los 9 requisitos en tareas y estimar tiempos; montar el tablero de GitHub Projects | Autor | **H2** 2027-01-21 |
+| 4. Implementación | 2027-01-21 a 2027-03-31 | Programar el backend (entidades, endpoints y base de datos); programar las vistas de reserva, carta en tiempo real y cultura | Autor | — |
+| 5. Pruebas | 2027-04-01 a 2027-04-23 | Probar los 9 requisitos con la matriz de trazabilidad; medir la carga de la carta (menos de 2 s) y hacer la prueba de las 3 personas; corregir los fallos | Autor | — |
+| 6. Despliegue | 2027-04-26 a 2027-05-07 | Publicar la web y la base de datos; comprobar que todo sigue en 0 € y que el backend es Java/Spring Boot | Autor | **H3** 2027-05-07 |
+| 7. Seguimiento y cierre | 2027-02-11 a 2027-06-18 | Revisar el avance cada dos semanas contra este guion; actualizar la bitácora de IA y la documentación; cerrar antes del 2027-06-18 (REST-02) | Autor | — |
 
 ## 8. Glosario
 

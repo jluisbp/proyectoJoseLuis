@@ -17,3 +17,5 @@ Esta bitácora **hace de declaración de uso de IA** del módulo.
 | Fecha | Agente y modelo | Qué se pidió y qué decidí yo | Dónde quedó |
 |---|---|---|---|
 | 2026-12-03 | `documentador` · `opencode/deepseek-v4.1-flash-free` | Redactó las 7 obligaciones con su norma y la ficha de la ayuda de Gijón Impulsa; quité la licencia de apertura y descarté la ayuda de turismo porque el local no está en el registro | `docs/01-analisis.md` §5-§6 |
+| 2026-12-08 | `documentador` · `opencode/deepseek-v4.1-flash-free` | Guion de trabajo con las 7 fases y sus fechas, 3 hitos y 2-3 tareas por fase; confirmé que el responsable soy yo en todas y que no enlazo tablero | `docs/01-analisis.md` §7 |
+| 2026-12-08 | `documentador` · `opencode/deepseek-v4.1-flash-free` | Redactó el hueco y la diferenciación en 4 párrafos; confirmé que la web de Mi Huarique es la solución más parecida y acepté dónde otras son mejores | `docs/01b-sota.md` §5 |
