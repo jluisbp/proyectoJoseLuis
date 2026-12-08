@@ -79,23 +79,27 @@ flowchart TD
 | RF-02 | El cliente ve la carta con los precios de los platos | funcional | Se abre la carta y se comprueban los precios |
 | RF-03 | El dueño cambia el precio de un plato y el cambio se ve en la carta del cliente sin recargar la página | funcional | Se cambia un precio y se comprueba que la carta abierta muestra el precio nuevo sin recargar |
 | RF-04 | El cliente ve una página que explica los platos y la cultura peruana | funcional | 3 personas que no conocen la gastronomía ni la cultura peruana piden un plato en menos de 5 minutos |
+| RF-05 | Solo el dueño, con su usuario y contraseña, puede ver las reservas y cambiar los precios | funcional | Se intenta abrir el panel sin sesión y no deja; con la sesión del dueño, sí |
 | RNF-01 | La carta de la web carga en menos de 2 segundos | no funcional | Se mide con el cronómetro del navegador al abrir la carta |
 | REST-01 | Todas las tecnologías usadas tienen un coste total de 0 €; solo planes gratuitos | restricción | Se revisa la lista de tecnologías y si se contrató algún plan de pago |
 | REST-02 | El proyecto se entrega antes del 2027-06-18 (H3) | restricción | Se comprueba que la entrega se hace antes del 2027-06-18 |
 | REST-03 | El backend se hace con Java/Spring Boot | restricción | Se revisa el código del repositorio |
+| REST-04 | La web está publicada en internet, con una dirección pública | restricción | Se abre la dirección desde otro ordenador o desde datos móviles y carga la web |
 
 ### Matriz de trazabilidad
 
 | Objetivo | Requisito | Caso de uso | Pantalla o endpoint | Prueba o indicador |
 |---|---|---|---|---|
 | **OBJ-01** Que un cliente reserve mesa desde la web, sin llamar por teléfono. *Medida:* el tutor hace una reserva desde la web y aparece en la lista del día | RF-01 | pendiente | pendiente | pendiente |
-| **OBJ-02** Que el cliente vea en la carta los precios que ha puesto el dueño. *Medida:* el dueño cambia un precio y el cambio se ve en la carta del cliente | RF-02 | pendiente | pendiente | pendiente |
+| **OBJ-02** Que el cliente vea en la carta los precios que ha puesto el dueño. *Medida:* con su usuario y contraseña, el dueño cambia un precio y el cambio se ve en la carta del cliente; sin sesión, el panel no deja entrar | RF-02 | pendiente | pendiente | pendiente |
 | OBJ-02 | RF-03 | pendiente | pendiente | pendiente |
+| OBJ-02 | RF-05 | pendiente | pendiente | pendiente |
 | OBJ-02 | RNF-01 | pendiente | pendiente | pendiente |
 | **OBJ-03** Que un cliente que no conoce la gastronomía ni la cultura peruana entienda qué se sirve. *Medida:* 3 personas que no la conocen piden un plato en menos de 5 minutos, las 3 | RF-04 | pendiente | pendiente | pendiente |
 | Todos los objetivos | REST-01 | pendiente | pendiente | pendiente |
 | Todos los objetivos | REST-02 | pendiente | pendiente | pendiente |
 | Todos los objetivos | REST-03 | pendiente | pendiente | pendiente |
+| Todos los objetivos | REST-04 | pendiente | pendiente | pendiente |
 
 ## 5. Obligaciones fiscales, laborales y de prevención (CE 1g)
 
@@ -142,9 +146,9 @@ flowchart TD
 |---|---|---|---|---|
 | 1. Análisis | 2026-11-06 a 2026-11-26 | Cerrar el documento de inicio y los apartados 1-6 del análisis; buscar las normas y la ayuda y anotar su estado | Autor | **H1** 2026-11-26 |
 | 2. Diseño | 2026-11-26 a 2026-12-10 | Diseñar la base de datos y los mockups de las tres pantallas (reserva, carta y cultura); definir la arquitectura Java/Spring Boot + SQL | Autor | — |
-| 3. Planificación | 2026-12-10 a 2027-01-21 | Desglosar los 9 requisitos en tareas y estimar tiempos; montar el tablero de GitHub Projects | Autor | **H2** 2027-01-21 |
+| 3. Planificación | 2026-12-10 a 2027-01-21 | Desglosar los 10 requisitos en tareas y estimar tiempos; montar el tablero de GitHub Projects | Autor | **H2** 2027-01-21 |
 | 4. Implementación | 2027-01-21 a 2027-03-31 | Programar el backend (entidades, endpoints y base de datos); programar las vistas de reserva, carta en tiempo real y cultura | Autor | — |
-| 5. Pruebas | 2027-04-01 a 2027-04-23 | Probar los 9 requisitos con la matriz de trazabilidad; medir la carga de la carta (menos de 2 s) y hacer la prueba de las 3 personas; corregir los fallos | Autor | — |
+| 5. Pruebas | 2027-04-01 a 2027-04-23 | Probar los 10 requisitos con la matriz de trazabilidad; medir la carga de la carta (menos de 2 s) y hacer la prueba de las 3 personas; corregir los fallos | Autor | — |
 | 6. Despliegue | 2027-04-26 a 2027-05-07 | Publicar la web y la base de datos; comprobar que todo sigue en 0 € y que el backend es Java/Spring Boot | Autor | **H3** 2027-05-07 |
 | 7. Seguimiento y cierre | 2027-02-11 a 2027-06-18 | Revisar el avance cada dos semanas contra este guion; actualizar la bitácora de IA y la documentación; cerrar antes del 2027-06-18 (REST-02) | Autor | — |
 

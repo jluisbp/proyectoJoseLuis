@@ -17,6 +17,6 @@ Esta bitácora **hace de declaración de uso de IA** del módulo.
 | Fecha | Agente y modelo | Qué se pidió y qué decidí yo | Dónde quedó |
 |---|---|---|---|
 | 2026-12-03 | `documentador` · `opencode/deepseek-v4.1-flash-free` | Redactó las 7 obligaciones con su norma y la ficha de la ayuda de Gijón Impulsa; quité la licencia de apertura y descarté la ayuda de turismo porque el local no está en el registro | `docs/01-analisis.md` §5-§6 |
-| 2026-12-08 | `documentador` · `opencode/deepseek-v4.1-flash-free` | Guion de trabajo con las 7 fases y sus fechas, 3 hitos y 2-3 tareas por fase; confirmé que el responsable soy yo en todas y que no enlazo tablero | `docs/01-analisis.md` §7 |
-| 2026-12-08 | `documentador` · `opencode/deepseek-v4.1-flash-free` | Redactó el hueco y la diferenciación en 4 párrafos; confirmé que la web de Mi Huarique es la solución más parecida y acepté dónde otras son mejores | `docs/01b-sota.md` §5 |
-| 2026-12-08 | `documentador` · `opencode/deepseek-v4.1-flash-free` | Sustituí Mi Huarique por Gastrochigre en la tabla y ajusté el §5 para que cite la misma web; tú diste la URL y confirmaste que la habías leído | `docs/01b-sota.md` §2 y §5 |
+| 2026-12-08 | `documentador` · `opencode/deepseek-v4.1-flash-free` | Guion de las 7 fases y 3 hitos, y dos requisitos nuevos (login del dueño y web publicada); confirmé el responsable único y metí el login en la medida de OBJ-02 | `docs/01-analisis.md` §4 y §7 |
+| 2026-12-08 | `documentador` · `opencode/deepseek-v4.1-flash-free` | Redactó el hueco y la diferenciación y luego pasó de Mi Huarique a Gastrochigre; elegí esa web y confirmé que la había leído | `docs/01b-sota.md` §2 y §5 |
+| 2026-12-08 | `documentador` · `opencode/deepseek-v4.1-flash-free` | Redactó los apartados 1 a 4 y el contexto 8.1 del diseño; aporté los temas y sus fuentes, el login del panel, el alcance y que la web se publica | `docs/02-diseno.md` §1-§4 y §8.1 |
