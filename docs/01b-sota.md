@@ -29,7 +29,7 @@
 |---|---|---|---|---|---|
 | TheFork (ElTenedor) | Restaurantes que quieren captar clientes nuevos | Marketplace: el cliente busca y reserva; el restaurante gestiona con TheFork Manager | Suscripción ~30 €/mes + 2-4 € por comensal | [thefork.es](https://www.thefork.es/) · 2026-12-02 | leído |
 | CoverManager | Restaurantes y grupos en España | Gestión de reservas y mesas | Unos 150 € al mes | [covermanager.com](https://www.covermanager.com/) · 2026-12-02 | leído |
-| Reserva en la web del propio restaurante | Restaurantes con web propia | Formulario de reserva con día, hora y comensales | no lo dice | [mi-huarique.com](https://mi-huarique.com) · 2026-11-26 | leído |
+| Reserva en la web del propio restaurante | Restaurantes con web propia | Formulario de reserva (nombre, teléfono, fecha y hora, número de personas); el restaurante confirma después | no lo dice | [gastrochigre.com/reservas](https://gastrochigre.com/reservas/) · 2026-12-08 | leído |
 | TastyIgniter (código abierto) | Restaurantes que quieren su propio sistema | Plataforma PHP/Laravel con pedidos, reserva de mesa y gestión | Gratuito, licencia MIT | [github.com/tastyigniter](https://github.com/tastyigniter/TastyIgniter) · 2026-12-02 | leído |
 | Libreta de papel y teléfono | Restaurantes pequeños | Se apunta la reserva a mano cuando el cliente llama | 0 €, pero cuesta tiempo | no aplica · 2026-12-02 | sin leer |
 | Hoja de cálculo compartida (Google Sheets) | Restaurantes con poco volumen | Lista compartida que se rellena a mano | Gratuito con cuenta de Google | [google.com/sheets/about](https://www.google.com/sheets/about/) · 2026-12-02 | leído |
@@ -60,7 +60,7 @@
 
 **TheFork** y **CoverManager** resuelven la reserva, pero se pagan todos los meses, y TheFork suma además una comisión por comensal: para un restaurante pequeño con dos socios, ese gasto pesa.
 
-**La reserva en la web de Mi Huarique** es gratis, pero lo que consta de ella es un formulario con día, hora y comensales: no consta que las reservas se guarden en una base de datos del restaurante ni que la carta se pueda editar.
+**La reserva en la web del propio restaurante (Gastrochigre)** es gratis, pero lo que consta es un formulario que manda una solicitud: la propia página avisa de que la reserva no está hecha hasta que la confirme el restaurante, y no consta que se guarden en una base de datos ni que el dueño pueda editar la carta desde un panel.
 
 **Mi proyecto cubre ese hueco:** reserva, carta con los precios que pone el dueño y una página de cultura peruana, en una web propia y con coste 0 €.
 
