@@ -36,17 +36,29 @@ Cuatro temas, cada uno con dos fuentes independientes:
 
 | Parte | Qué contiene | Requisitos que cubre |
 |---|---|---|
-| [RELLENAR] | | |
+| **Base de datos** (MySQL) | Tablas de platos con su descripción y precio, reservas, y horarios y mesas | RF-01, RF-02, RF-03, RF-04 |
+| **Backend** (Java + Spring Boot) | Lógica y puntos de acceso: crear una reserva comprobando horario y mesa libre; leer la carta; cambiar un precio; listar las reservas del día; login del dueño con su usuario y contraseña (Spring Security) | RF-01, RF-02, RF-03, RNF-01, REST-03 |
+| **Web pública** (Thymeleaf + CSS + JavaScript) | Tres páginas: reserva, carta y cultura peruana | RF-01, RF-02, RF-04, RNF-01 |
+| **Panel del dueño** | Entrada con usuario y contraseña, lista de reservas del día y edición de los platos y sus precios | RF-01, RF-03 |
+| **Despliegue** | Publicación de la web y de la base de datos en Render, con el plan gratuito | REST-01 |
+
+`REST-02` (entregar antes del 2027-06-18) no se asigna a ninguna parte: es del proyecto entero, no de una pieza.
 
 ## 4. Objetivos y alcance (CE 2d)
 
 | Objetivo | Cómo se mide |
 |---|---|
-| OBJ-01 [RELLENAR] | |
+| **OBJ-01** Que un cliente reserve mesa desde la web, sin llamar por teléfono | El tutor hace una reserva desde la web y aparece en la lista del día |
+| **OBJ-02** Que el cliente vea en la carta los precios que ha puesto el dueño | Con su usuario y contraseña, el dueño cambia un precio y el cambio se ve en la carta del cliente; sin sesión, el panel no deja entrar |
+| **OBJ-03** Que un cliente que no conoce la gastronomía ni la cultura peruana entienda qué se sirve | 3 personas que no la conocen piden un plato en menos de 5 minutos, las 3 |
 
 | Entra en el proyecto | No entra (y por qué) |
 |---|---|
-| [RELLENAR] | |
+| Reserva online, comprobando horario y mesa libre | **Cobro o pago online**: en el local se cobra al terminar y una pasarela añadiría otro sistema y comisiones |
+| Carta con los precios que el dueño cambia al momento | **Facturación**: no es una gestión que resuelva la web |
+| Página de cultura peruana | **App móvil**: duplica el trabajo y ya se descartó en el análisis (no encaja con DAW ni DIW) |
+| Panel del dueño con usuario y contraseña | **Multiidioma**: no está en los requisitos; si sobra tiempo, se puede añadir después |
+| Publicación en Render con coste 0 € | **Avisos por correo o SMS**: haría falta un servicio de envío y no hay ninguno comprobado que sea gratis |
 
 ## 5. Recursos (CE 2e)
 
@@ -66,11 +78,15 @@ Cuatro temas, cada uno con dos fuentes independientes:
 
 ```mermaid
 flowchart LR
-    U["[Persona que lo usa]"] -->|"[qué hace]"| S["[Mi aplicación]"]
-    S -->|"[para qué]"| E["[Servicio externo]"]
+    C["Cliente<br/>quien reserva"] -->|"reserva, consulta la carta<br/>y lee la cultura"| W["Web pública<br/>Thymeleaf + CSS + JS"]
+    D["Dueño"] -->|"entra con usuario y contraseña,<br/>ve las reservas y cambia precios"| P["Panel de gestión"]
+    W --> B["Backend<br/>Java + Spring Boot"]
+    P --> B
+    B -->|"lee y guarda reservas, platos y precios"| DB[("Base de datos<br/>MySQL")]
+    R["Render<br/>alojamiento gratis"] -.->|"donde se ejecuta"| B
 ```
 
-**Cómo leerlo:** [RELLENAR: 1 o 2 frases]
+**Cómo leerlo:** Quien reserva usa la web pública para reservar y consultar la carta y la cultura; el dueño entra en el panel con su usuario y contraseña para ver las reservas del día y cambiar precios. Las dos partes hablan con el mismo backend, que guarda todo en la base de datos. **La aplicación no se conecta a ningún servicio externo**: no cobra, no manda correos y no usa mapas ni redes sociales.
 
 ### 8.2 Partes de la aplicación, datos e interfaz
 
