@@ -62,15 +62,30 @@ Cuatro temas, cada uno con dos fuentes independientes:
 
 ## 5. Recursos (CE 2e)
 
-*Semana del 3-dic. Recursos materiales y personales, con cantidades.*
+> **Guía.** Todo lo que necesitas: personas, equipos, programas y servicios. Con cantidades.
+
+| Recurso | Tipo (personal / material) | Cantidad | Para qué parte |
+|---|---|---|---|
+| [RELLENAR] | | | |
 
 ## 6. Presupuesto (CE 2f)
 
-*Semana del 3-dic. Presupuesto desglosado y coherente con los recursos.*
+> **Guía.** Una fila por cada recurso del apartado 5, aunque cueste 0 €.
+
+| Concepto | Cantidad | Precio por unidad | Total | Enlace del precio, fecha y estado (`leído` / `sin leer`) |
+|---|---|---|---|---|
+| [RELLENAR] | | | | |
+| **Total** | | | **[RELLENAR] €** | |
 
 ## 7. Financiación (CE 2g)
 
-*Semana del 3-dic. Cuánto dinero hace falta para empezar y de dónde sale.*
+> **Guía.** Cuánto dinero hace falta para ponerlo en marcha y de dónde sale.
+
+**Dinero necesario para empezar:** [RELLENAR] €
+
+| Origen del dinero | Cantidad | Condiciones |
+|---|---|---|
+| [RELLENAR] | | |
 
 ## 8. Documentación de diseño (CE 2h)
 
@@ -90,8 +105,53 @@ flowchart LR
 
 ### 8.2 Partes de la aplicación, datos e interfaz
 
-*Semana del 3-dic.*
+#### 8.2.1 Partes de la aplicación
+
+```mermaid
+flowchart LR
+    U["[Persona que lo usa]"] --> W["[Parte web: tecnología]"]
+    W --> S["[Servidor: tecnología]"]
+    S --> B[("[Base de datos]")]
+```
+
+**Cómo leerlo:** [RELLENAR: 1 o 2 frases]
+
+#### 8.2.2 Datos
+
+```mermaid
+erDiagram
+    ENTIDAD_A ||--o{ ENTIDAD_B : "tiene"
+    ENTIDAD_A {
+        int id
+        string nombre
+    }
+    ENTIDAD_B {
+        int id
+        date fecha
+    }
+```
+
+**Cómo leerlo:** [RELLENAR]
+
+#### 8.2.3 Interfaz
+
+| Pantalla | Quién la usa | Qué se ve y qué se puede hacer | Requisitos |
+|---|---|---|---|
+| [RELLENAR] | | | |
+
+```mermaid
+flowchart LR
+    P1["[Pantalla 1]"] -->|"[botón o acción]"| P2["[Pantalla 2]"]
+```
+
+**Cómo leerlo:** [RELLENAR]
 
 ## 9. Calidad a controlar (CE 2i)
 
-*Semana del 3-dic. Aspectos de calidad (accesibilidad, rendimiento, seguridad...) con su umbral.*
+> **Guía.** Tres aspectos o más. El umbral es el mínimo que aceptas.
+
+| Aspecto | Umbral | Cómo lo voy a medir |
+|---|---|---|
+| Accesibilidad | [RELLENAR] | |
+| Rendimiento | [RELLENAR] | |
+| Seguridad | [RELLENAR] | |
