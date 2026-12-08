@@ -154,11 +154,13 @@ flowchart TD
 
 ## 8. Glosario
 
-*Una cosa, un nombre: define los términos del dominio y de tu proyecto, y anota los sinónimos que **no** vas a usar en ningún documento. Con **5 términos** basta; crece con el proyecto.*
-
 | Término | Definición | Sinónimos que NO uso |
 |---|---|---|
-| [RELLENAR] | | |
+| **Reserva** | Día, hora y número de comensales que un cliente pide para comer en el restaurante. | «reservación», «booking» |
+| **Comensal** | Cada persona que ocupa una plaza en una reserva. | «cubierto», «pax» |
+| **Carta** | Lista de platos y bebidas con su precio, la que el dueño edita. | «menú» (es otra cosa: el del día), «carta digital» |
+| **Panel de gestión** | Zona privada del dueño para ver las reservas y editar la carta. | «backoffice», «administración», «zona admin» |
+| **Comunidad de bienes** | Forma jurídica de dos o más socios que explotan un negocio en común; no es una sociedad y no tiene personalidad propia. | «sociedad», «empresa conjunta» |
 
 ---
 

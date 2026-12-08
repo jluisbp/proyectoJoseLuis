@@ -40,7 +40,7 @@ Cuatro temas, cada uno con dos fuentes independientes:
 | **Backend** (Java + Spring Boot) | Lógica y puntos de acceso: crear una reserva comprobando horario y mesa libre; leer la carta; cambiar un precio; listar las reservas del día; login del dueño con su usuario y contraseña (Spring Security) | RF-01, RF-02, RF-03, RNF-01, REST-03 |
 | **Web pública** (Thymeleaf + CSS + JavaScript) | Tres páginas: reserva, carta y cultura peruana | RF-01, RF-02, RF-04, RNF-01 |
 | **Panel del dueño** | Entrada con usuario y contraseña, lista de reservas del día y edición de los platos y sus precios | RF-01, RF-03 |
-| **Despliegue** | Publicación de la web y de la base de datos en Render, con el plan gratuito | REST-01 |
+| **Despliegue** | Publicación de la web y de la base de datos en Render, con el plan gratuito | REST-01, REST-04 |
 
 `REST-02` (entregar antes del 2027-06-18) no se asigna a ninguna parte: es del proyecto entero, no de una pieza.
 

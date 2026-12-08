@@ -17,6 +17,7 @@ Esta bitácora **hace de declaración de uso de IA** del módulo.
 | Fecha | Agente y modelo | Qué se pidió y qué decidí yo | Dónde quedó |
 |---|---|---|---|
 | 2026-12-03 | `documentador` · `opencode/deepseek-v4.1-flash-free` | Redactó las 7 obligaciones con su norma y la ficha de la ayuda de Gijón Impulsa; quité la licencia de apertura y descarté la ayuda de turismo porque el local no está en el registro | `docs/01-analisis.md` §5-§6 |
-| 2026-12-08 | `documentador` · `opencode/deepseek-v4.1-flash-free` | Guion de las 7 fases y 3 hitos, y dos requisitos nuevos (login del dueño y web publicada); confirmé el responsable único y metí el login en la medida de OBJ-02 | `docs/01-analisis.md` §4 y §7 |
+| 2026-12-08 | `documentador` · `opencode/deepseek-v4.1-flash-free` | Guion de las 7 fases y 3 hitos, dos requisitos nuevos (login del dueño y web publicada) y el glosario de 5 términos; confirmé el responsable único y metí el login en la medida de OBJ-02 | `docs/01-analisis.md` §4, §7 y §8 |
 | 2026-12-08 | `documentador` · `opencode/deepseek-v4.1-flash-free` | Redactó el hueco y la diferenciación y luego pasó de Mi Huarique a Gastrochigre; elegí esa web y confirmé que la había leído | `docs/01b-sota.md` §2 y §5 |
 | 2026-12-08 | `documentador` · `opencode/deepseek-v4.1-flash-free` | Redactó los apartados 1 a 4 y el contexto 8.1 del diseño; aporté los temas y sus fuentes, el login del panel, el alcance y que la web se publica | `docs/02-diseno.md` §1-§4 y §8.1 |
+| 2026-12-08 | `documentador` · `opencode/deepseek-v4.1-flash-free` | Rellenó las 6 filas semanales del registro de tutoría; le di las horas (12,5 h en total) y confirmé que el tag `h1` está subido | `docs/registro-tutoria.md` |
