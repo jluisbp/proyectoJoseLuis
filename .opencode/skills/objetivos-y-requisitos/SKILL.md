@@ -5,7 +5,7 @@ description: "Guía el paso 5: de 2 a 4 objetivos medibles (OBJ-01…) y requisi
 
 # objetivos-y-requisitos
 
-**Versión:** 0.1.0 · **Estado:** no probado
+**Versión:** 0.1.1 · **Estado:** no probado
 
 ## Objetivo
 
@@ -18,7 +18,7 @@ Que la persona rellene el apartado **4** de `docs/01-analisis.md` (criterio 1f):
 1. **Partir de la necesidad** que eligió en el paso 3. Preguntar: «¿cómo sabrás que tu proyecto ha servido?».
 2. **De 2 a 4 objetivos**, cada uno con la forma **verbo + qué + para quién + cómo se medirá**. Numerados `OBJ-01`, `OBJ-02`…
 3. **Prueba de medida:** cada objetivo se mide con un número, un sí/no o una prueba. «Mejorar la gestión» no se puede medir: pedir que lo reescriba ella.
-4. **Dónde se escriben:** en la primera columna de la **matriz de trazabilidad** (`OBJ-01 <objetivo>`), con la medida en la misma frase.
+4. **Dónde se escriben:** en una tabla `ID | Objetivo | Cómo se mide`, debajo de la tabla de requisitos y antes de la **matriz de trazabilidad**. En la primera columna de la matriz se repite `OBJ-01 <objetivo>`.
 
 ### Requisitos
 
