@@ -25,7 +25,7 @@ Cuatro temas, cada uno con dos fuentes independientes:
 |---|---|---|
 | ¿La sé usar o la veo en el ciclo? | **Sí**: Java, SQL, HTML, CSS y JavaScript se dan en DWES, DWEC y DIW | **No**: es PHP con Laravel, y eso no lo he cursado |
 | Coste | **0 €**: Spring Boot, MySQL, Render y Thymeleaf son gratuitos; el coste es mi tiempo | 0 € de licencia (MIT), pero TastyIgniter **no da hosting**: habría que buscar uno con PHP y MySQL por mi cuenta |
-| ¿Cubre mis requisitos? | **Los 8**: reserva, carta editable al momento, página de cultura, carta en menos de 2 s y backend Java (REST-03) | Cubre reserva y carta, pero la página de cultura y el cambio de precio en vivo habría que montarlos; además el backend no sería Java y **rompe el REST-03** |
+| ¿Cubre mis requisitos? | **Los 10**: reserva, carta editable al momento, página de cultura, carta en menos de 2 s, backend Java (REST-03), login del dueño (RF-05) y web publicada (REST-04) | Cubre reserva y carta, pero la página de cultura y el cambio de precio en vivo habría que montarlos; además el backend no sería Java y **rompe el REST-03** |
 | Principal riesgo | El **plazo**: programar todo desde cero, y que el plan gratuito se quede corto en RAM o tráfico | Depender de un código ajeno que no domino: adaptar plantillas en PHP y resolver los fallos sin saber el lenguaje |
 
 **Decisión y motivo:** **la A**. Es la única que cumple el REST-03 (backend Java/Spring Boot) y la que puedo defender como trabajo propio; la B resolvería antes la reserva, pero me dejaría sin el módulo y sin control del código.
@@ -62,30 +62,46 @@ Cuatro temas, cada uno con dos fuentes independientes:
 
 ## 5. Recursos (CE 2e)
 
-> **Guía.** Todo lo que necesitas: personas, equipos, programas y servicios. Con cantidades.
-
 | Recurso | Tipo (personal / material) | Cantidad | Para qué parte |
 |---|---|---|---|
-| [RELLENAR] | | | |
+| **Desarrollador** (el autor) | personal | 1 persona · **125 h** | Todas: base de datos, backend, web pública, panel y despliegue |
+| **Ordenador portátil** | material | 1 (propiedad del autor) | Backend, web pública, panel y base de datos en local |
+| **Visual Studio Code** | material | 1 instalación (gratuita) | Todo el código |
+| **Java 21 y Spring Boot** | material | 1 instalación (gratuita) | Backend y panel del dueño |
+| **MySQL** | material | 1 base de datos (gratuita) | Base de datos |
+| **Docker Desktop** | material | 1 instalación (versión gratuita) | Base de datos en local |
+| **Git y GitHub** | material | 1 cuenta (gratuita) | Repositorio y entrega |
+| **Navegador web** | material | 1 | Web pública y pruebas |
+| **Render** | material | 1 servicio (plan gratuito) | Despliegue, con la dirección gratuita que da el propio servicio |
+| **Conexión a internet** | material | 1 | Todas las partes |
 
 ## 6. Presupuesto (CE 2f)
 
-> **Guía.** Una fila por cada recurso del apartado 5, aunque cueste 0 €.
-
 | Concepto | Cantidad | Precio por unidad | Total | Enlace del precio, fecha y estado (`leído` / `sin leer`) |
 |---|---|---|---|---|
-| [RELLENAR] | | | | |
-| **Total** | | | **[RELLENAR] €** | |
+| **Desarrollador** (el autor) | 125 h | 16,64 €/h | **2.080,00 €** | [BOE-A-2025-7766, XIX convenio de consultoría y TIC, anexo I](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-7766) · 2026-12-09 · `leído` |
+| Ordenador portátil | 1 | 0 € | 0 € | Ya es del autor: no se compra |
+| Visual Studio Code | 1 | 0 € | 0 € | Gratuito: [code.visualstudio.com](https://code.visualstudio.com/) · 2026-12-09 · `leído` |
+| Java 21 y Spring Boot | 1 | 0 € | 0 € | Gratuito: [spring.io](https://spring.io/projects/spring-boot) · 2026-12-09 · `leído` |
+| MySQL | 1 | 0 € | 0 € | Gratuito: [dev.mysql.com](https://dev.mysql.com/downloads/) · 2026-12-09 · `leído` |
+| Docker Desktop | 1 | 0 € | 0 € | Versión gratuita: [docker.com](https://www.docker.com/products/docker-desktop/) · 2026-12-09 · `leído` |
+| Git y GitHub | 1 | 0 € | 0 € | Cuenta gratuita: [github.com](https://github.com/) · 2026-12-09 · `leído` |
+| Navegador web | 1 | 0 € | 0 € | Ya lo tiene el autor |
+| Render | 1 | 0 € | 0 € | [render.com/pricing](https://render.com/pricing) · 2026-12-08 · `leído` |
+| Conexión a internet | 1 | 0 € | 0 € | Ya la tiene el autor: no hay gasto nuevo |
+| **Total** | | | **2.080,00 €** | |
+
+*Cálculo del precio por hora: 29.949,83 € al año (salario base más plus convenio de 2026 de «Titulado de Grado Superior») ÷ 1.800 h de jornada anual (art. 20) = 16,64 €/h. Esa categoría es «ad personam»: solo la mantienen quienes ya la tenían antes del convenio (disposición transitoria primera); el área 3 (Programación) tiene sus propios grupos y niveles.*
 
 ## 7. Financiación (CE 2g)
 
-> **Guía.** Cuánto dinero hace falta para ponerlo en marcha y de dónde sale.
-
-**Dinero necesario para empezar:** [RELLENAR] €
+**Dinero necesario para empezar:** **0 €**. El portátil, los programas, GitHub y Render ya están o son gratuitos. Los 2.080,00 € del presupuesto son las **horas del autor**: no es dinero que haya que pagar ahora.
 
 | Origen del dinero | Cantidad | Condiciones |
 |---|---|---|
-| [RELLENAR] | | |
+| **Aportación de los dos socios** de la comunidad de bienes | 0 € (no hace falta para empezar) | Solo si aparece un gasto no previsto, como un dominio o un plan de pago; lo deciden entre los dos |
+
+*No se cuenta con la ayuda de Gijón Impulsa: los dos plazos de 2026 están cerrados (`01-analisis.md:130-132`).*
 
 ## 8. Documentación de diseño (CE 2h)
 
@@ -109,49 +125,91 @@ flowchart LR
 
 ```mermaid
 flowchart LR
-    U["[Persona que lo usa]"] --> W["[Parte web: tecnología]"]
-    W --> S["[Servidor: tecnología]"]
-    S --> B[("[Base de datos]")]
+    C["Cliente<br/>navegador"] --> W["Web pública<br/>Thymeleaf + CSS + JavaScript"]
+    D["Dueño<br/>navegador"] --> P["Panel del dueño<br/>Thymeleaf + Spring Security"]
+    W --> S["Backend<br/>Java 21 + Spring Boot"]
+    P --> S
+    S --> B[("Base de datos<br/>MySQL")]
+    R["Render<br/>plan gratuito"] -.->|"donde se ejecuta"| S
 ```
 
-**Cómo leerlo:** [RELLENAR: 1 o 2 frases]
+**Cómo leerlo:** El cliente y el dueño usan el navegador. La web pública y el panel están hechos con Thymeleaf, CSS y JavaScript, y el panel además pide usuario y contraseña con Spring Security. Los dos hablan con el backend de Java 21 y Spring Boot, que lee y guarda en MySQL. Todo se ejecuta en Render, con el plan gratuito.
 
 #### 8.2.2 Datos
 
 ```mermaid
 erDiagram
-    ENTIDAD_A ||--o{ ENTIDAD_B : "tiene"
-    ENTIDAD_A {
+    MESA ||--o{ RESERVA : "se reserva en"
+    HORARIO ||--o{ RESERVA : "marca el tramo"
+    CATEGORIA ||--o{ PLATO : "agrupa"
+    RESERVA {
+        int id
+        date fecha
+        time hora
+        int comensales
+        string nombre_cliente
+        string telefono
+        boolean cancelada
+    }
+    MESA {
+        int id
+        int numero
+        int capacidad
+    }
+    HORARIO {
+        int id
+        string dia_semana
+        time apertura
+        time cierre
+    }
+    CATEGORIA {
         int id
         string nombre
     }
-    ENTIDAD_B {
+    PLATO {
         int id
-        date fecha
+        string nombre
+        string descripcion
+        decimal precio
+    }
+    USUARIO {
+        int id
+        string usuario
+        string contrasena
     }
 ```
 
-**Cómo leerlo:** [RELLENAR]
+**Cómo leerlo:** Una mesa tiene muchas reservas a lo largo del tiempo, y cada reserva se guarda en un tramo de horario, que es lo que permite comprobar que la hora cae dentro de la apertura (RF-01). Cada reserva apunta el día, la hora, cuántos comensales son, cómo contactar con quien reserva y si está cancelada. La carta agrupa los platos por categorías, y cada plato guarda su descripción y su precio, que es lo que el dueño cambia (RF-02 y RF-03). El usuario es la cuenta del dueño para entrar en el panel (RF-05). Platos y usuario no se relacionan con las reservas.
 
 #### 8.2.3 Interfaz
 
 | Pantalla | Quién la usa | Qué se ve y qué se puede hacer | Requisitos |
 |---|---|---|---|
-| [RELLENAR] | | | |
+| **Reserva** | Cliente | Formulario con día, hora, comensales, nombre y teléfono; se comprueba que la hora está en el horario y que hay mesa libre | RF-01 |
+| **Carta** | Cliente | Los platos agrupados por categoría, con su precio; el precio cambia sin recargar | RF-02, RF-03, RNF-01 |
+| **Cultura peruana** | Cliente | Qué se sirve y qué es la gastronomía peruana | RF-04 |
+| **Entrada del dueño** | Dueño | Usuario y contraseña; sin sesión no deja pasar | RF-05 |
+| **Reservas del día** | Dueño | Lista de las reservas del día, con la opción de cancelarlas | RF-01, RF-05 |
+| **Editar plato** | Dueño | Cambia nombre, descripción, categoría y precio de un plato | RF-02, RF-03, RF-05 |
 
 ```mermaid
 flowchart LR
-    P1["[Pantalla 1]"] -->|"[botón o acción]"| P2["[Pantalla 2]"]
+    M["Menú superior"] <-->|"cambiarse de página"| R["Reserva"]
+    M <-->|"cambiarse de página"| C["Carta"]
+    M <-->|"cambiarse de página"| CU["Cultura peruana"]
+    L["Entrada del dueño<br/>dirección aparte"] -->|"usuario y contraseña"| LIS["Reservas del día"]
+    LIS -->|"botón editar"| ED["Editar plato"]
+    ED -->|"guardar"| LIS
 ```
 
-**Cómo leerlo:** [RELLENAR]
+**Cómo leerlo:** El menú superior está en las tres páginas públicas y lleva a cualquiera de ellas: reserva, carta y cultura. La entrada del dueño no aparece en ese menú: tiene su propia dirección, para que no se encuentre por casualidad. Desde ella, con usuario y contraseña, el dueño pasa a las reservas del día o a editar un plato; al guardar, vuelve a la lista de reservas.
 
 ## 9. Calidad a controlar (CE 2i)
 
-> **Guía.** Tres aspectos o más. El umbral es el mínimo que aceptas.
-
 | Aspecto | Umbral | Cómo lo voy a medir |
 |---|---|---|
-| Accesibilidad | [RELLENAR] | |
-| Rendimiento | [RELLENAR] | |
-| Seguridad | [RELLENAR] | |
+| Accesibilidad | Las tres páginas públicas pasan el comprobador del navegador con 90 o más | Pestaña Lighthouse del navegador, en las tres páginas |
+| Rendimiento | La carta carga en menos de 2 s | Cronómetro del navegador al abrir la carta (RNF-01) |
+| Seguridad | Ninguna pantalla del dueño se abre sin sesión, y la contraseña no se guarda en claro | Intento abrir cada pantalla sin entrar; miro la base de datos (RF-05) |
+| Usabilidad | 3 personas que no conocen la comida peruana piden un plato en menos de 5 minutos | Pruebo con 3 personas y cronometro (RF-04 y OBJ-03) |
+| Móvil | Las tres páginas públicas se ven sin desplazamiento horizontal y el menú se usa con el dedo, en una pantalla de 360 px de ancho | Modo móvil del navegador a 360×640 y la revisión de Lighthouse en móvil |
